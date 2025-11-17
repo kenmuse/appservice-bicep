@@ -17,7 +17,7 @@ param webAppName string = uniqueString(resourceGroup().id)
   'P3'
   'P4'
 ])
-param sku string = 'S1'
+param sku string = 'B1'
 
 @description('Resource group location')
 param location string = resourceGroup().location
